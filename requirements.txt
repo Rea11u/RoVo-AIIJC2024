@@ -1,0 +1,13 @@
+tensorflow
+keras
+librosa
+noisereduce
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+pillow
+mutagen
+soundfile
+jupyter
